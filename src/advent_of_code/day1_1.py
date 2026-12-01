@@ -11,6 +11,7 @@ def main():
     
     x = sorted(frequency.items(), key=lambda x: -x[1])
     a, b, c = x[0][0], x[1][0], x[2][0]
+    print(a, b, c)
     print(a*b*c)
 
 if __name__ == "__main__":
